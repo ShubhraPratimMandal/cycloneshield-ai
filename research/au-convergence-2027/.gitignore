@@ -1,9 +1,0 @@
-__pycache__/
-*.py[cod]
-.venv/
-venv/
-data/raw/
-data/processed/
-outputs/*
-!outputs/.gitkeep
-.DS_Store
